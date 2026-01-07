@@ -1,0 +1,10 @@
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<!-- Required permission for microphone access -->
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+<!-- Specify that the app requires a microphone -->
+<uses-feature
+        android:name="android.hardware.microphone"
+        android:required="true" />
+</manifest>
