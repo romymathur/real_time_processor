@@ -39,7 +39,7 @@ class _AudioMLDemoState extends State<AudioMLDemo> {
   ProcessingStats? _stats;
   Timer? _statsTimer;
 
-  final String _modelPath = 'assets/audio_model.ptl';  // Change to your model
+  final String _modelPath = 'assets/models/model.ptl';  // Change to your model
   final int _inputSize = 512;  // Change based on your model
 
   @override

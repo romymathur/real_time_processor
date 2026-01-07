@@ -317,6 +317,7 @@ class RealTimeProcessorPlugin :
                     File(modelPath)
                 } else {
                     // Load from assets
+                    println("The downloaded file will be stored in ${context.filesDir}")
                     val assetFile = File(context.filesDir, "model.ptl")
                     context.assets.open(modelPath).use { input ->
                         assetFile.outputStream().use { output ->
