@@ -70,7 +70,7 @@ class RealTimeProcessorPlugin :
 
 
     override fun onAttachedToEngine(flutterPluginBinding: FlutterPlugin.FlutterPluginBinding) {
-        channel = MethodChannel(flutterPluginBinding.binaryMessenger, "real_time_processor")
+        channel = MethodChannel(flutterPluginBinding.binaryMessenger, "audio_ml_processor")
         channel.setMethodCallHandler(this)
         context = flutterPluginBinding.applicationContext
     }

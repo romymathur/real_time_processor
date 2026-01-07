@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:real_time_processor/real_time_processor.dart';
 
 void main() {
@@ -8,7 +7,7 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({Key? key}) : super(key: key);
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -24,7 +23,7 @@ class MyApp extends StatelessWidget {
 }
 
 class AudioMLDemo extends StatefulWidget {
-  const AudioMLDemo({Key? key}) : super(key: key);
+  const AudioMLDemo({super.key});
 
   @override
   State<AudioMLDemo> createState() => _AudioMLDemoState();

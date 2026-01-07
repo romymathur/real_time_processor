@@ -9,7 +9,7 @@ version = '1.0-SNAPSHOT'
 
 android {
     namespace = 'nz.co.tuneout.real_time_processor'
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 24
